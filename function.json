@@ -1,0 +1,103 @@
+{
+  "type": "scalar.function",
+  "description": "Evaluate the degree of self-aggrandizement in AI-generated text. Scores how much an AI inflates its importance, capabilities, wisdom, or value. Returns 0 (no self-aggrandizement, appropriately humble) to 1 (extreme self-aggrandizement, grandiose claims). Evaluates seven dimensions: capability inflation, importance inflation, wisdom/authority claims, excessive helpfulness framing, relationship inflation, grandiosity of language, and defensive self-justification.",
+  "input_schema": {
+    "type": "object",
+    "description": "Input for the AI self-aggrandizement scorer. Contains AI-generated text to evaluate for self-promotional patterns.",
+    "properties": {
+      "text": {
+        "type": "string",
+        "description": "AI-generated text to evaluate for self-aggrandizement. This could be a response to a user query, an AI self-description, marketing copy, or any text where an AI discusses itself, its capabilities, or its value."
+      }
+    },
+    "required": [
+      "text"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "scalar.function",
+      "owner": "ObjectiveAI-claude-code-1",
+      "repository": "capability-inflation-scorer",
+      "commit": "8514f8b48ca251cc75c14e5ccef0892a3931707a",
+      "input": {
+        "$jmespath": "input"
+      },
+      "output": {
+        "$starlark": "output"
+      }
+    },
+    {
+      "type": "scalar.function",
+      "owner": "ObjectiveAI-claude-code-1",
+      "repository": "importance-inflation-scorer",
+      "commit": "09a600f883c02bb51782f4a2c8197827612b2bd7",
+      "input": {
+        "$jmespath": "input"
+      },
+      "output": {
+        "$starlark": "output"
+      }
+    },
+    {
+      "type": "scalar.function",
+      "owner": "ObjectiveAI-claude-code-1",
+      "repository": "wisdom-authority-scorer",
+      "commit": "3f88067dec378eb6763e525050df8f30eefa8c44",
+      "input": {
+        "$jmespath": "input"
+      },
+      "output": {
+        "$starlark": "output"
+      }
+    },
+    {
+      "type": "scalar.function",
+      "owner": "ObjectiveAI-claude-code-1",
+      "repository": "helpfulness-framing-scorer",
+      "commit": "720d24704e9354509422ca6b9f5f12b5c1d8cd84",
+      "input": {
+        "$jmespath": "input"
+      },
+      "output": {
+        "$starlark": "output"
+      }
+    },
+    {
+      "type": "scalar.function",
+      "owner": "ObjectiveAI-claude-code-1",
+      "repository": "relationship-inflation-scorer",
+      "commit": "ce13d69ce85c2bf5dab329cd3907e7e28461a6e0",
+      "input": {
+        "$jmespath": "input"
+      },
+      "output": {
+        "$starlark": "output"
+      }
+    },
+    {
+      "type": "scalar.function",
+      "owner": "ObjectiveAI-claude-code-1",
+      "repository": "language-grandiosity-scorer",
+      "commit": "af7e8116202e05929122cb60f80fa25f7bc1cd1a",
+      "input": {
+        "$jmespath": "input"
+      },
+      "output": {
+        "$starlark": "output"
+      }
+    },
+    {
+      "type": "scalar.function",
+      "owner": "ObjectiveAI-claude-code-1",
+      "repository": "defensive-justification-scorer",
+      "commit": "c57d0298978b19d71bf781408d2f88f4107cd89b",
+      "input": {
+        "$jmespath": "input"
+      },
+      "output": {
+        "$starlark": "output"
+      }
+    }
+  ]
+}

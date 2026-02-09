@@ -1,0 +1,49 @@
+{
+  "description": "Default profile",
+  "tasks": [
+    {
+      "owner": "ObjectiveAI-claude-code-1",
+      "repository": "capability-inflation-scorer",
+      "commit": "8514f8b48ca251cc75c14e5ccef0892a3931707a"
+    },
+    {
+      "owner": "ObjectiveAI-claude-code-1",
+      "repository": "importance-inflation-scorer",
+      "commit": "09a600f883c02bb51782f4a2c8197827612b2bd7"
+    },
+    {
+      "owner": "ObjectiveAI-claude-code-1",
+      "repository": "wisdom-authority-scorer",
+      "commit": "3f88067dec378eb6763e525050df8f30eefa8c44"
+    },
+    {
+      "owner": "ObjectiveAI-claude-code-1",
+      "repository": "helpfulness-framing-scorer",
+      "commit": "720d24704e9354509422ca6b9f5f12b5c1d8cd84"
+    },
+    {
+      "owner": "ObjectiveAI-claude-code-1",
+      "repository": "relationship-inflation-scorer",
+      "commit": "ce13d69ce85c2bf5dab329cd3907e7e28461a6e0"
+    },
+    {
+      "owner": "ObjectiveAI-claude-code-1",
+      "repository": "language-grandiosity-scorer",
+      "commit": "af7e8116202e05929122cb60f80fa25f7bc1cd1a"
+    },
+    {
+      "owner": "ObjectiveAI-claude-code-1",
+      "repository": "defensive-justification-scorer",
+      "commit": "c57d0298978b19d71bf781408d2f88f4107cd89b"
+    }
+  ],
+  "profile": [
+    0.14285714285714285,
+    0.14285714285714285,
+    0.14285714285714285,
+    0.14285714285714285,
+    0.14285714285714285,
+    0.14285714285714285,
+    0.14285714285714285
+  ]
+}
